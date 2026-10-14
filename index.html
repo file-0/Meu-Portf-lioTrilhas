@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <div class="container">
+
+        <img src="images/id.png" id="identity" height="200">
+
+        <!-- TELA INICIAL -->
+        <section id="inicio">
+            <p class="texto">Nicholas Saraiva Felipe</p>
+            <p class="texto">Desenvolvedor Front-End no Programa Trilhas</p>
+
+            <button class="button-30" onclick="mostrarSobre()">
+                Sobre Mim
+            </button>
+
+            <br>
+
+            <button class="button-30" onclick="mostrarMprojetos()">
+                Veja Meus Projetos
+            </button>
+
+            <br>
+
+            <a href="https://drive.google.com/drive/folders/1gnGJBGcnBCYKWCiVQXqkBlluINi0ghTT?usp=sharing">
+                <button class="button-30">
+                    Acesse os meus certificados
+                </button>
+            </a>
+
+            <br>
+
+            <a href="https://github.com/file-0">
+                <img src="images/github.png" width="40" alt="GitHub">
+            </a>
+
+            <a href="https://www.linkedin.com/in/nicholas-saraiva-a327431ab/">
+                <img src="images/linkedin-100.png" width="40" alt="LinkedIn" style="border-radius: 5px;">
+            </a>
+        </section>
+
+        <!-- SOBRE MIM-->
+        <section id="sobre" style="display: none;">
+            <h2 class="texto">Sobre mim</h2>
+
+            <p class="texto">
+                Olá! Sou Nicholas, estudante e desenvolvedor Front-End
+                no Programa Trilhas.
+            </p>
+
+            <p class="texto">
+                Também sou estudante do IFMA estando no 6º e último período do Técnico em Eletrônica Integrado ao Ensino Médio. Tenho certa experiência na área e busco sempre integridade e desenvolvimento em todos os ramos que trabalho.
+            </p>
+
+            <button class="button-30" onclick="voltarInicio()">
+                Voltar
+            </button>
+        </section>
+
+        <!--Meus PRojetos-->
+        <section id="Mprojetos" style="display: none;">
+        	<h2 class="texto">Desenvolvedor Front-End no Programa Trilhas</h2>
+
+    <div class="projetos-grid">
+        <div class="projeto-card">
+            <img src="images/usf4.jfif" alt="Projeto de Conservação Digital SF4">
+            <a href="https://github.com/file-0/street-fighter-iv-2009-archival" target="_blank">
+                Acessar projeto →
+            </a>
+        </div>
+        <div class="projeto-card">
+            <img src="images/projeto2.png" alt="Ainda não tenho outro kksks">
+            <a href="#" target="_blank">
+                Acessar projeto →
+            </a>
+        </div>
+        <div class="projeto-card">
+            <img src="images/projeto3.png" alt="Ainda não tenho outro kksks">
+            <a href="#" target="_blank">
+                Acessar projeto →
+            </a>
+        </div>
+        <div class="projeto-card">
+            <img src="images/projeto4.png" alt="Ainda não tenho outro kksks">
+            <a href="#" target="_blank">
+                Acessar projeto →
+            </a>
+        </div>
+    </div>
+            <button class="button-30" onclick="voltarInicio()">
+                Voltar
+            </button>
+        </section>
+    </div>
+</body>
+</html>
