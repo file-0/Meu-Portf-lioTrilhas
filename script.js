@@ -1,15 +1,21 @@
-        function mostrarSobre() {
-            document.getElementById("inicio").style.display = "none";
-            document.getElementById("sobre").style.display = "block";
-        }
+const menuToggle = document.querySelector("#menuToggle");
+const navigation = document.querySelector("#navigation");
 
-        function mostrarMprojetos(){
-        	document.getElementById("inicio").style.display = "none";
-        	document.getElementById("Mprojetos").style.display = "block";
-        }
+if (menuToggle && navigation) {
+  menuToggle.addEventListener("click", () => {
+    const isOpen = navigation.classList.toggle("open");
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute("aria-label", isOpen ? "Fechar menu" : "Abrir menu");
+  });
 
-        function voltarInicio() {
-            document.getElementById("sobre").style.display = "none";
-            document.getElementById("Mprojetos").style.display = "none";
-            document.getElementById("inicio").style.display = "block";
-        }
+  navigation.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => {
+      navigation.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Abrir menu");
+    });
+  });
+}
+
+const year = document.querySelector("#currentYear");
+if (year) year.textContent = new Date().getFullYear();
